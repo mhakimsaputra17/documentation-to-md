@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Docs2MD",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Convert any documentation website into AI-friendly Markdown or PDF files. Perfect for vibe coding with AI assistants like ChatGPT, Claude, and GitHub Copilot. Eliminate AI hallucinations by providing accurate documentation context.",
+  "url": "https://docs.mhakimsaputra.me",
+  "operatingSystem": "Web Browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "Docs2MD Team"
+  },
+  "featureList": [
+    "Documentation website crawling",
+    "Markdown conversion",
+    "PDF generation",
+    "AI enhancement with GPT-4o-mini",
+    "Batch processing",
+    "Offline documentation access",
+    "AI-optimized formatting"
+  ],
+  "screenshot": "https://docs.mhakimsaputra.me/og-image.png",
+  "keywords": "documentation converter, markdown converter, pdf converter, ai vibe coding, chatgpt documentation, claude ai, github copilot, documentation scraper, web to markdown, docs to pdf"
+}
