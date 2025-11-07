@@ -214,10 +214,10 @@ export default function ResultPage() {
             ← Start New Conversion
           </Button>
 
-          <div className="flex items-center justify-between">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <div className="flex items-center gap-3 mb-2">
-                <h1 className="text-4xl font-bold bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent">
+              <div className="flex flex-wrap items-center gap-3 mb-2">
+                <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent">
                   Conversion Ready
                 </h1>
                 <Badge className="bg-green-600">
@@ -225,7 +225,7 @@ export default function ResultPage() {
                   Ready
                 </Badge>
               </div>
-              <p className="text-muted-foreground text-lg">
+              <p className="text-muted-foreground text-base sm:text-lg">
                 <Badge variant="secondary" className="mr-2">{selectedPages.length}</Badge>
                 of {pages.length} pages selected
               </p>
@@ -236,7 +236,7 @@ export default function ResultPage() {
           </div>
         </motion.div>
 
-        <div className="grid lg:grid-cols-3 gap-6 mb-6">
+        <div className="grid lg:grid-cols-3 gap-4 sm:gap-6 mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -245,28 +245,28 @@ export default function ResultPage() {
           >
             <Card className="border-2 shadow-xl">
               <CardHeader>
-                <div className="flex items-center justify-between">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
-                    <CardTitle className="text-xl">Crawled Pages</CardTitle>
-                    <CardDescription className="mt-1">
+                    <CardTitle className="text-lg sm:text-xl">Crawled Pages</CardTitle>
+                    <CardDescription className="mt-1 text-sm">
                       Select the pages you want to include in the conversion
                     </CardDescription>
                   </div>
-                  <Badge variant="outline" className="text-sm">
+                  <Badge variant="outline" className="text-sm self-start sm:self-center">
                     {pages.length} total
                   </Badge>
                 </div>
               </CardHeader>
               <Separator />
               <CardContent className="pt-6">
-                <div className="space-y-2 max-h-[600px] overflow-y-auto pr-2">
+                <div className="space-y-2 max-h-[400px] sm:max-h-[500px] lg:max-h-[600px] overflow-y-auto pr-2">
                   {pages.map((page, index) => (
                     <motion.div
                       key={page.url}
                       initial={{ opacity: 0, x: -20 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: index * 0.01 }}
-                      className={`flex items-center gap-3 p-4 rounded-xl border-2 transition-all cursor-pointer group ${
+                      className={`flex items-center gap-2 sm:gap-3 p-3 sm:p-4 rounded-xl border-2 transition-all cursor-pointer group ${
                         page.selected
                           ? 'bg-primary/5 border-primary shadow-sm'
                           : 'bg-card border-border hover:border-primary/30 hover:shadow-sm'
@@ -283,11 +283,11 @@ export default function ResultPage() {
                         <p className="font-semibold text-sm truncate group-hover:text-primary transition-colors">{page.title}</p>
                         <p className="text-xs text-muted-foreground truncate mt-1">{page.url}</p>
                       </div>
-                      <Badge variant="outline" className="text-xs">#{index + 1}</Badge>
+                      <Badge variant="outline" className="text-xs flex-shrink-0">#{index + 1}</Badge>
                       <Button
                         size="sm"
                         variant="ghost"
-                        className="flex-shrink-0"
+                        className="flex-shrink-0 h-8 w-8 p-0"
                         onClick={(e) => {
                           e.stopPropagation()
                           handlePreview(page)
@@ -301,7 +301,7 @@ export default function ResultPage() {
 
                 <Separator className="my-4" />
                 
-                <div className="flex gap-2">
+                <div className="flex flex-col sm:flex-row gap-2">
                   <Button
                     size="sm"
                     variant="outline"
@@ -517,13 +517,13 @@ export default function ResultPage() {
         </div>
 
         <Dialog open={showPreview} onOpenChange={setShowPreview}>
-          <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto">
+          <DialogContent className="max-w-[95vw] sm:max-w-3xl md:max-w-4xl max-h-[85vh] overflow-y-auto">
             <DialogHeader>
-              <DialogTitle>{previewPage?.title}</DialogTitle>
-              <DialogDescription>{previewPage?.url}</DialogDescription>
+              <DialogTitle className="text-base sm:text-lg">{previewPage?.title}</DialogTitle>
+              <DialogDescription className="text-sm break-all">{previewPage?.url}</DialogDescription>
             </DialogHeader>
             <div
-              className="prose dark:prose-invert max-w-none"
+              className="prose prose-sm sm:prose dark:prose-invert max-w-none"
               dangerouslySetInnerHTML={{ __html: previewPage?.content || '' }}
             />
           </DialogContent>

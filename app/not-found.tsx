@@ -35,10 +35,10 @@ export default function NotFound() {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3 }}
             >
-              <CardTitle className="text-4xl font-bold bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent">
+              <CardTitle className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent">
                 404 - Page Not Found
               </CardTitle>
-              <CardDescription className="text-base mt-3">
+              <CardDescription className="text-sm sm:text-base mt-3 px-4">
                 The page you're looking for doesn't exist or has been moved.
               </CardDescription>
             </motion.div>

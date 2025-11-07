@@ -118,8 +118,8 @@ export default function ProgressPage() {
             ← Back to Home
           </Button>
 
-          <div className="flex items-center justify-between mb-3">
-            <h1 className="text-4xl font-bold bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-3">
+            <h1 className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent">
               Crawling Documentation
             </h1>
             {progress.status === 'crawling' && (

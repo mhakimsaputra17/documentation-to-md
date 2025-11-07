@@ -83,7 +83,7 @@ export default function Home() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
-            className="text-5xl font-bold mb-4 bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent"
+            className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-slate-900 via-primary to-slate-700 dark:from-slate-100 dark:via-primary dark:to-slate-300 bg-clip-text text-transparent"
           >
             Docs2MD
           </motion.h1>
@@ -92,7 +92,7 @@ export default function Home() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
-            className="text-lg text-muted-foreground max-w-xl mx-auto"
+            className="text-base sm:text-lg text-muted-foreground max-w-xl mx-auto px-4"
           >
             Convert documentation websites into AI-friendly Markdown & PDF files. Perfect for vibe coding with ChatGPT, Claude & Copilot.
           </motion.p>
@@ -105,8 +105,8 @@ export default function Home() {
         >
           <Card className="border-2 shadow-xl shadow-black/5 backdrop-blur">
             <CardHeader className="space-y-3">
-              <CardTitle className="text-2xl">Enter Documentation URL</CardTitle>
-              <CardDescription className="text-base">
+              <CardTitle className="text-xl sm:text-2xl">Enter Documentation URL</CardTitle>
+              <CardDescription className="text-sm sm:text-base">
                 Provide the root URL of the documentation you want to convert
               </CardDescription>
             </CardHeader>
